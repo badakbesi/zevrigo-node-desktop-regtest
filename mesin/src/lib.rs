@@ -35,7 +35,7 @@ use zevrigo_wallet_core::{AddressError, decode_address};
 /// RPC node lokal (bawaan regtest node dan miner).
 pub(crate) const RPC_LOKAL: &str = "http://127.0.0.1:28801";
 /// Gerbang RPC publik jaringan demo (tinggi jaringan).
-pub(crate) const RPC_PUBLIK: &str = "https://demo-gerbang-rpc.zevrigo.online";
+pub(crate) const RPC_PUBLIK: &str = "https://zevrigo-regtest-gerbang-rpc.zevrigo.online";
 /// Baris log paling banyak yang disimpan.
 pub(crate) const MAKS_LOG: usize = 500;
 /// Blok terakhir paling banyak yang ditampilkan.
@@ -317,9 +317,9 @@ pub fn tautan_resmi(url: &str) -> bool {
     url == "https://zevrigo.online/"
         || url.starts_with("https://zevrigo.online/unduh/")
         || url.starts_with("https://zevrigo.online/artikel/")
-        || url == "https://demo-explorer.zevrigo.online"
-        || url.starts_with("https://demo-explorer.zevrigo.online/")
-        || url == "https://github.com/badakbesi/zevrigo-regtest/issues"
+        || url == "https://zevrigo-regtest-explorer.zevrigo.online"
+        || url.starts_with("https://zevrigo-regtest-explorer.zevrigo.online/")
+        || url == "https://github.com/badakbesi/zevrigo-node-desktop-regtest/issues"
 }
 
 /// Status node dari pengamatan (lihat [`Mesin::keadaan_node`]). `sinkron` hanya bila tinggi jaringan sudah diketahui dan

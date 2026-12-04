@@ -265,7 +265,7 @@ export function createMockBackend(): MockBackendKontrol {
           tinggiLokal: 0,
           tinggiJaringan: TINGGI_JARINGAN_AWAL,
         };
-        tambahLog('node', 'info', 'Seed resmi bawaan dipakai: demo-seed-p2p.zevrigo.online');
+        tambahLog('node', 'info', 'Seed resmi bawaan dipakai: zevrigo-regtest-seed-p2p.zevrigo.online');
         tambahLog('node', 'info', 'Rekan terhubung (1 rekan)');
 
         const t2 = setTimeout(() => {
@@ -468,7 +468,7 @@ export function createMockBackend(): MockBackendKontrol {
         rekan: 0,
         pesanGalat: 'Koneksi ke seed jaringan demo terputus.',
         detailGalat:
-          'ERR_P2P_SEED_UNREACHABLE: gagal tersambung ke demo-seed-p2p.zevrigo.online:18444 (waktu habis 15000 ms)',
+          'ERR_P2P_SEED_UNREACHABLE: gagal tersambung ke zevrigo-regtest-seed-p2p.zevrigo.online:18444 (waktu habis 15000 ms)',
       };
       tambahLog('node', 'galat', 'Galat node: koneksi ke seed jaringan demo terputus.');
     },

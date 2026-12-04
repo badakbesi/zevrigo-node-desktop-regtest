@@ -34,6 +34,5 @@ lokal.
   ulang oleh pencipta.
 - **BELUM dipasang**: sidecar binaries (`src-tauri/binaries/zevrigo-node`, `zevrigo-miner`) — perlu dibangun dari
   repo inti dan ditaruh manual, atau skrip/workflow CI diadaptasi dari pola `zevrigo-wallet`.
-- **BELUM di-push**: riwayat git mulai bersih (pola DEC-08), menunggu pencipta membuat repo GitHub
-  `badakbesi/zevrigo-node-desktop` (BELUM ada — berbeda dari zevrigo-node-vps-remote yang sudah dibuat pencipta)
-  lalu menjalankan `git init`/`add`/`commit`/`push`.
+- **SUDAH di-push**: repo GitHub `badakbesi/zevrigo-node-desktop-regtest` sudah ada dan `main` lokal sama dengan
+  `origin/main` (dua commit: struktur awal + workflow rilis desktop).

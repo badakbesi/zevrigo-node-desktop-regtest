@@ -44,7 +44,7 @@ const id = {
     folderData: 'Folder data',
     bukaFolder: 'Buka folder',
     bantuan:
-      'Node tersambung sendiri ke seed resmi demo-seed-p2p.zevrigo.online; RPC hanya di komputer ini.',
+      'Node tersambung sendiri ke seed resmi zevrigo-regtest-seed-p2p.zevrigo.online; RPC hanya di komputer ini.',
     bantuanVps:
       'Node berjalan di VPS Anda (layanan demo-zevrigo-node) dan tetap menyala walau aplikasi ditutup.',
     konfirmasiHentikanJudul: 'Penambang sedang berjalan',
@@ -333,7 +333,7 @@ const en: Dict = {
     folderData: 'Data folder',
     bukaFolder: 'Open folder',
     bantuan:
-      'The node connects on its own to the official seed demo-seed-p2p.zevrigo.online; RPC is local to this computer only.',
+      'The node connects on its own to the official seed zevrigo-regtest-seed-p2p.zevrigo.online; RPC is local to this computer only.',
     bantuanVps:
       'The node runs on your VPS (the demo-zevrigo-node service) and keeps running even when the app is closed.',
     konfirmasiHentikanJudul: 'The miner is running',

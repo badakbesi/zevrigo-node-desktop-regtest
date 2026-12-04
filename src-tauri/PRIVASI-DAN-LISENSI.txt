@@ -10,18 +10,18 @@ jaringan di-reset atau chain ditulis ulang. Ini bukan penawaran investasi.
 - Aplikasi tidak membuat dan tidak menyimpan wallet atau kunci rahasia. Hadiah tambang dikirim ke alamat
   Zevrigo Wallet yang Anda tempel; alamat itu disimpan di folder data (pengaturan-zevrigo-node.json).
 - Node menyimpan chain, kunci identitas rekan P2P, dan alamat rekan di folder data (~/.zevrigo di Linux,
-  %USERPROFILE%\.zevrigo di Windows). Node tersambung ke seed resmi demo-seed-p2p.zevrigo.online lewat
+  %USERPROFILE%\.zevrigo di Windows). Node tersambung ke seed resmi zevrigo-regtest-seed-p2p.zevrigo.online lewat
   Cloudflare dan ke rekan lain; seed dan rekan melihat alamat IP Anda saat tersambung.
 - RPC node hanya di 127.0.0.1 (tidak bisa dibuka dari komputer lain). Node tidak menerima sambungan masuk.
 - Untuk menampilkan tinggi jaringan, aplikasi bertanya ke gerbang RPC publik
-  https://demo-gerbang-rpc.zevrigo.online (tanpa alamat atau data Anda).
+  https://zevrigo-regtest-gerbang-rpc.zevrigo.online (tanpa alamat atau data Anda).
 - Tanpa analitik, telemetri, atau kuki. Tautan hanya dibuka di browser sistem untuk situs resmi
-  (zevrigo.online, demo-explorer.zevrigo.online, Issues GitHub zevrigo-regtest).
+  (zevrigo.online, zevrigo-regtest-explorer.zevrigo.online, Issues GitHub zevrigo-node-desktop-regtest).
 Cloudflare memproses lalu lintas menurut kebijakan privasinya sendiri: https://www.cloudflare.com/privacypolicy/
 
 3. Lisensi
 Dilisensikan dengan MIT atau Apache-2.0, sesuai pilihan Anda.
-Kode sumber: https://github.com/badakbesi/zevrigo-regtest dan https://github.com/badakbesi/zevrigo
+Kode sumber: https://github.com/badakbesi/zevrigo-node-desktop-regtest dan https://github.com/badakbesi/zevrigo
 Perangkat lunak ini disediakan "apa adanya", tanpa jaminan apa pun.
 
 ------------------------------------------------------------------------------------
@@ -37,15 +37,15 @@ network is reset or the chain is rewritten. This is not an investment offer.
 - The app creates and stores no wallet and no secret keys. Mining rewards go to the Zevrigo Wallet address
   you paste; that address is stored in the data folder (pengaturan-zevrigo-node.json).
 - The node stores the chain, its P2P identity key, and peer addresses in the data folder (~/.zevrigo on
-  Linux, %USERPROFILE%\.zevrigo on Windows). It connects to the official seed demo-seed-p2p.zevrigo.online
+  Linux, %USERPROFILE%\.zevrigo on Windows). It connects to the official seed zevrigo-regtest-seed-p2p.zevrigo.online
   through Cloudflare and to other peers; the seed and peers see your IP address while connected.
 - The node RPC listens on 127.0.0.1 only. The node accepts no incoming connections.
-- To show the network height, the app asks the public RPC gateway https://demo-gerbang-rpc.zevrigo.online
+- To show the network height, the app asks the public RPC gateway https://zevrigo-regtest-gerbang-rpc.zevrigo.online
   (without your address or data).
 - No analytics, telemetry, or cookies. Links open in the system browser for official sites only.
 Cloudflare processes traffic under its own privacy policy: https://www.cloudflare.com/privacypolicy/
 
 3. License
 Licensed under MIT or Apache-2.0, at your option.
-Source code: https://github.com/badakbesi/zevrigo-regtest and https://github.com/badakbesi/zevrigo
+Source code: https://github.com/badakbesi/zevrigo-node-desktop-regtest and https://github.com/badakbesi/zevrigo
 This software is provided "as is", without warranty of any kind.
