@@ -1,8 +1,9 @@
 # Aplikasi Zevrigo Node — mode desktop (Windows, Linux). Build dan uji di Linux (AppImage) dan Windows (installer
 # NSIS). Jalan saat main berubah atau workflow ini diubah (build dan uji saja, artefak untuk dicoba), manual
-# (workflow_dispatch: artefak), atau saat pencipta mem-push tag `zevrigo-node-desktop-gui` (dipisah dari
-# zevrigo-regtest/app 30 Nov 2026, Q225/Q227; dulu tag zevrigo-regtest-gui): build, uji, lalu rilis DRAF berisi
-# installer, AppImage, dan SHA256SUMS.txt. Pencipta menguji draf lalu menerbitkannya. Belum ditandatangani (DEC-40).
+# (workflow_dispatch: artefak), atau saat pencipta mem-push tag `node-desktop-regtest-v0.1.0` (dipisah dari
+# zevrigo-regtest/app 30 Nov 2026, Q225/Q227; dulu tag zevrigo-node-desktop-gui / zevrigo-regtest-gui): build,
+# uji, lalu rilis DRAF berisi installer, AppImage, dan SHA256SUMS.txt. Pencipta menguji draf lalu menerbitkannya.
+# Belum ditandatangani (DEC-40).
 # Sidecar zevrigo-node dan zevrigo-miner dibangun dari repo inti pada ZEVRIGO_CORE_REF, lalu ditaruh di
 # src-tauri/binaries/<nama>-<target triple> untuk Tauri `externalBin`.
 
@@ -11,7 +12,7 @@ name: Aplikasi Zevrigo Node (desktop)
 on:
   push:
     branches: ["main"]
-    tags: ["zevrigo-node-desktop-gui"]
+    tags: ["node-desktop-regtest-v0.1.0"]
   workflow_dispatch:
 
 permissions:
@@ -22,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ZEVRIGO_CORE_REF: 16060e0ba2731d702e09ff542e0e4a07f8f33b1f
+  ZEVRIGO_CORE_REF: 4401b8a007eb4b6fce7a0ed648ab39ba15b77d17
   CARGO_TERM_COLOR: never
   CI: "true"
 
